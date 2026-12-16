@@ -1,11 +1,26 @@
-## Hi, I’m Leon
+# Hi, I’m Leon Xu 👋
 
-I’m building [**Dealora**](https://github.com/Leonxu6/dealora), a self-hosted sales agent that researches companies, writes emails and follows up with buyers.
+I study **Integrative Systems and Design** at **HKUST**. I build AI agents for work, conversation and games.
 
-You can retry a job. You can’t unsend an email. Here’s how I test [crash recovery](https://github.com/Leonxu6/dealora/blob/da2d3aeacab22207017de96264a91c732d413d46/plugin/dealora/tests/test_scheduler.py#L247-L253) and [duplicate reply prevention](https://github.com/Leonxu6/dealora/blob/da2d3aeacab22207017de96264a91c732d413d46/plugin/dealora/tests/test_tools.py#L236-L252).
+- 🔭 **Building** [Dealora](https://github.com/Leonxu6/dealora), a self-hosted sales agent that researches companies, writes emails and follows up with buyers.
+- 🌱 **Exploring** reinforcement learning by teaching a bot to follow players in Minecraft.
+- 💭 **Curious about** when a [desktop assistant](https://github.com/Leonxu6/wakeupagent) should step in and when it should stay quiet.
 
-### Other things I’ve built
+### 🧰 Tech stack
 
-- [**DataSteward**](https://github.com/Leonxu6/datasteward) lets you preview and roll back an agent’s edits to manufacturing records.
-- [**Wren**](https://github.com/Leonxu6/Wren) is a chat companion that decides whether to reply before deciding what to say.
-- [**Minecraft RL**](https://github.com/Leonxu6/Minecraft_RL) is where I experiment with behavior cloning and PPO in PyTorch.
+**Languages** &nbsp; `Python` `TypeScript` `SQL`<br>
+**AI & agents** &nbsp; `LangGraph` `PyTorch` `Ollama`<br>
+**Data & tools** &nbsp; `PostgreSQL` `SQLite` `Docker`
+
+### 🛠️ Selected projects
+
+| Project | What I built |
+| :--- | :--- |
+| [**Dealora**](https://github.com/Leonxu6/dealora) | An email scheduler and a dashboard for tracking sales conversations. |
+| [**DataSteward**](https://github.com/Leonxu6/datasteward) | A tool to preview and undo an agent’s edits to manufacturing data. |
+| [**Wren**](https://github.com/Leonxu6/Wren) | A chat companion that can wait, reply or stay silent. |
+| [**Minecraft RL**](https://github.com/Leonxu6/Minecraft_RL) | A PyTorch training loop that teaches a bot to follow players using PPO. |
+
+### 🤝 Let’s build together
+
+Want to work on Dealora? Browse the [good first issues](https://github.com/Leonxu6/dealora/labels/good%20first%20issue) or join the [community](https://github.com/Leonxu6/dealora/blob/main/CONTRIBUTING.md#talk-to-us). English and Chinese are both welcome.
