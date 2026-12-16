@@ -6,8 +6,6 @@ I’m a **Forward Deployed Engineer** building my own company, **VantPost**. I s
 
 I’ve delivered a range of projects, from integrating factory data to deploying AI assistants on private networks. At one factory, staff had to ask several departments for information. I built a prototype so they could query ERP and MES data in one place.
 
-I contributed [four fixes to Suna](https://github.com/kortix-ai/CompanyOS/pulls?q=is%3Apr+is%3Amerged+author%3ALeonxu6) after running into bugs on site. I talk about [my first three months as an FDE](https://www.bilibili.com/video/BV1v2Ht6cEfm/) in Mandarin.
-
 ### Projects
 
 | Project | What I built |
