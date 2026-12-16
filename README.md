@@ -2,11 +2,11 @@
 
 [LinkedIn](https://www.linkedin.com/in/leonliyangxu/) · [Bilibili](https://space.bilibili.com/3461576885537037) · [VantPost](https://www.vantpost.com/) · [Dealora](https://www.dealora-ai.xyz/)
 
-I’m a **Forward Deployed Engineer (FDE)** building my own company, **VantPost**. I also study Integrative Systems and Design at **HKUST**.
+I’m a **Forward Deployed Engineer** building my own company, **VantPost**. I study Integrative Systems and Design at **HKUST**.
 
-I’ve delivered a range of projects, from integrating factory data to deploying AI assistants on private networks. At one factory, getting an answer often meant asking several departments. I built a prototype that let them query ERP and MES data in one place.
+I’ve delivered a range of projects, from integrating factory data to deploying AI assistants on private networks. At one factory, staff had to ask several departments for information. I built a prototype so they could query ERP and MES data in one place.
 
-I contributed [four fixes to Suna](https://github.com/kortix-ai/CompanyOS/pulls?q=is%3Apr+is%3Amerged+author%3ALeonxu6) after running into bugs on site. I also made a [video in Mandarin about my first three months as an FDE](https://www.bilibili.com/video/BV1v2Ht6cEfm/).
+I contributed [four fixes to Suna](https://github.com/kortix-ai/CompanyOS/pulls?q=is%3Apr+is%3Amerged+author%3ALeonxu6) after running into bugs on site. I talk about [my first three months as an FDE](https://www.bilibili.com/video/BV1v2Ht6cEfm/) in Mandarin.
 
 ### Projects
 
